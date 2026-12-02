@@ -1,0 +1,6 @@
+{
+  "name": "Bodywise SafeStart",
+  "description": "Personal body-active skincare routine planner, 48-hour grooming lockout guard, 10-second shower logger, and SafeStart AI Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
